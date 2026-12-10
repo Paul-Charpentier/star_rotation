@@ -2334,5 +2334,77 @@
     "err_minus": 0.1,
     "ref_name": "Baycroft et al. 2023",
     "doi": "10.3847/2515-5172/acefc5"
+  },
+  {
+    "star": "Gl 581",
+    "period": 141.6,
+    "err_plus": 3.5,
+    "err_minus": 3.5,
+    "ref_name": "Irving et al. 2023",
+    "doi": "10.3847/1538-4357/acc468"
+  },
+  {
+    "star": "Gl 406",
+    "period": 2.6,
+    "err_plus": 0.2,
+    "err_minus": 0.2,
+    "ref_name": "Irving et al. 2023",
+    "doi": "10.3847/1538-4357/acc468"
+  },
+  {
+    "star": "Gl 317",
+    "period": 57.5,
+    "err_plus": 1.7,
+    "err_minus": 1.7,
+    "ref_name": "Irving et al. 2023",
+    "doi": "10.3847/1538-4357/acc468"
+  },
+  {
+    "star": "Gl 447",
+    "period": 175.9,
+    "err_plus": 3.4,
+    "err_minus": 3.4,
+    "ref_name": "Irving et al. 2023",
+    "doi": "10.3847/1538-4357/acc468"
+  },
+  {
+    "star": "Gl 581",
+    "period": 148.1,
+    "err_plus": 0.9,
+    "err_minus": 0.9,
+    "ref_name": "Engle & Guinan 2023",
+    "doi": "10.3847/2041-8213/acf472"
+  },
+  {
+    "star": "Gl 699",
+    "period": 149.5,
+    "err_plus": 0.6,
+    "err_minus": 0.6,
+    "ref_name": "Engle & Guinan 2023",
+    "doi": "10.3847/2041-8213/acf472"
+  },
+  {
+    "star": "Gl 299",
+    "period": 156.9,
+    "err_plus": 1.2,
+    "err_minus": 1.2,
+    "ref_name": "Engle & Guinan 2023",
+    "doi": "10.3847/2041-8213/acf472"
+  },
+  {
+    "star": "Gl 406",
+    "period": 2.698,
+    "err_plus": null,
+    "err_minus": null,
+    "ref_name": "Pass et al. 2023",
+    "doi": "10.3847/1538-3881/acd6a2"
+  },
+  {
+    "star": "Gl 699",
+    "period": 142,
+    "err_plus": 9,
+    "err_minus": 9,
+    "ref_name": "González Hernández et al. 2024",
+    "doi": "10.1051/0004-6361/202451311"
   }
 ]
